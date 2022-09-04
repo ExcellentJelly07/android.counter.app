@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@color/LightsOut"
+    tools:context="com.counterv2.MainActivity">
+
+    <TextView
+        android:id="@+id/activityTitle_textview"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true"
+        android:textColor="@color/JustWhite"
+        android:fontFamily="@font/circularmedium"
+        android:textSize="30sp"
+        android:text="@string/counter_activity_name"
+        tools:ignore="RelativeOverlap" />
+
+    <Button
+        android:id="@+id/dropDown_button"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:background="@drawable/layer_icon_arrow_down" />
+
+</RelativeLayout>

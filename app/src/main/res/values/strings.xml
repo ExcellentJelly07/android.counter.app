@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Counter</string>
+    <string name="counter_activity_name">Counter</string>
+    <string name="settings_activity_name">Settings</string>
+
+    <!--    counter app strings-->
+    <string name="counter_value_string">0</string>
+    <string name="counter_target_string">0</string>
+    <string name="blank_string" />
+    <!--    /counter app strings-->
+
+    <!--    counter setting strings-->
+    <string name="counterTarget_setting">Show Counter Target</string>
+    <string name="decrementButton_setting">Decrement Count Button</string>
+    <string name="useMediaKeys_setting">Use Volume Key Up to Increment Count</string>
+    <string name="vibrateOnIncrement_setting">Vibrate on Count Change</string>
+    <string name="soundEffectsOn_setting">Sound Effects on Count Change</string>
+    <!--    /counter setting strings-->
+
+    <!--    admob strings-->
+<!--    <string name="AdMobID_App">ca-app-pub-3940256099942544~3347511713</string>-->
+<!--    <string name="AdMobBannerID_screenEndBannerAd">ca-app-pub-3940256099942544/6300978111</string>-->
+<!--    <string name="AdMobInterstitialID_dropDownButtonInterstitialAd">ca-app-pub-3940256099942544/1033173712</string>-->
+<!--    <string name="AdMobInterstitialID_resetButtonInterstitialAd">ca-app-pub-3940256099942544/1033173712</string>-->
+    <!--    /admob strings-->
+
+    <!--    admob strings-->
+    <string name="AdMobID_App">ca-app-pub-4021230132271935~8872694953</string>
+    <string name="AdMobBannerID_screenEndBannerAd">ca-app-pub-4021230132271935/6128532996</string>
+    <string name="AdMobInterstitialID_dropDownButtonInterstitialAd">ca-app-pub-4021230132271935/9876206312</string>
+    <string name="AdMobInterstitialID_resetButtonInterstitialAd">ca-app-pub-4021230132271935/3063385958</string>
+    <!--    /admob strings-->
+
+</resources>

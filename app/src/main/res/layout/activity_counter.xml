@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@color/LightsOut"
+    tools:context="com.counterv2.MainActivity">
+
+    <TextView
+        android:id="@+id/counterValue_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/JustWhite"
+        android:fontFamily="@font/geometricmedium"
+        android:text="@string/counter_value_string"
+        android:textSize="100sp" />
+
+
+    <EditText
+        android:id="@+id/counterTarget_editText"
+        android:layout_width="100dp"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:background="@drawable/rounded_corner_box"
+        android:textColor="@color/JustWhite"
+        android:fontFamily="@font/circularmedium"
+        android:textSize="22sp"
+        android:text="@string/counter_target_string"
+        android:visibility="invisible"
+        android:inputType="number"
+        android:singleLine="true"
+        android:cursorVisible="false"
+        android:selectAllOnFocus="true" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:orientation="horizontal">
+
+    <Button
+        android:id="@+id/incrementValue_button"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="20dp"
+        android:layout_centerInParent="true"
+        android:background="@drawable/layer_icon_add" />
+
+
+    <Button
+        android:id="@+id/decrementValue_button"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginEnd="10dp"
+        android:layout_centerVertical="true"
+        android:layout_toStartOf="@+id/incrementValue_button"
+        android:background="@drawable/layer_icon_remove"
+        android:visibility="invisible" />
+
+    </RelativeLayout>
+
+    <Button
+        android:id="@+id/resetValue_button"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="0dp"
+        android:background="@drawable/layer_icon_reset" />
+
+</LinearLayout>

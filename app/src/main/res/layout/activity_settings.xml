@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@color/LightsOut"
+    tools:context="com.counterv2.MainActivity">
+
+    <RelativeLayout
+        android:id="@+id/counterTarget_layoutBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:background="@drawable/rounded_corner_box">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="40dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true"
+            android:textColor="@color/JustWhite"
+            android:fontFamily="@font/circularmedium"
+            android:textSize="20sp"
+            android:text="@string/counterTarget_setting"
+            tools:ignore="RelativeOverlap" />
+
+        <CheckBox
+            android:id="@+id/counterTarget_checkBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:buttonTint="@color/JustWhite" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/vibrateOnIncrement_layoutBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:background="@drawable/rounded_corner_box">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="40dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true"
+            android:textColor="@color/JustWhite"
+            android:fontFamily="@font/circularmedium"
+            android:textSize="20sp"
+            android:text="@string/vibrateOnIncrement_setting"
+            tools:ignore="RelativeOverlap" />
+
+        <CheckBox
+            android:id="@+id/vibrateOnIncrement_checkBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:buttonTint="@color/JustWhite" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/soundEffectsOn_layoutBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:background="@drawable/rounded_corner_box">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="40dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true"
+            android:textColor="@color/JustWhite"
+            android:fontFamily="@font/circularmedium"
+            android:textSize="20sp"
+            android:text="@string/soundEffectsOn_setting"
+            tools:ignore="RelativeOverlap" />
+
+        <CheckBox
+            android:id="@+id/soundEffectsOn_checkBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:buttonTint="@color/JustWhite" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/decrementCount_layoutBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:background="@drawable/rounded_corner_box">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="40dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true"
+            android:textColor="@color/JustWhite"
+            android:fontFamily="@font/circularmedium"
+            android:textSize="20sp"
+            android:text="@string/decrementButton_setting"
+            tools:ignore="RelativeOverlap" />
+
+        <CheckBox
+            android:id="@+id/decrementCount_checkBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:buttonTint="@color/JustWhite" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/useMediaKeyUp_layoutBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:background="@drawable/rounded_corner_box">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="40dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true"
+            android:textColor="@color/JustWhite"
+            android:fontFamily="@font/circularmedium"
+            android:textSize="20sp"
+            android:text="@string/useMediaKeys_setting"
+            tools:ignore="RelativeOverlap" />
+
+        <CheckBox
+            android:id="@+id/useMediaKeyUp_checkBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:buttonTint="@color/JustWhite" />
+
+    </RelativeLayout>
+
+
+
+</LinearLayout>
